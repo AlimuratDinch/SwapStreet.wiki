@@ -1,5 +1,8 @@
 Welcome to the CoolRepoName wiki!
 
+# Meeting Minutes
+All the meetings minutes are logged [here](https://github.com/AlimuratDinch/CoolRepoName/wiki/Meeting-Minutes)
+
 # Risks
 
 # User consent and end-user license agreement
