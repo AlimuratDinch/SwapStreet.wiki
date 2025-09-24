@@ -21,7 +21,7 @@ All the meetings minutes are logged [here](https://github.com/AlimuratDinch/Cool
 
 # Infrastructure and tools
 
-# Name Conventions
+# Naming Conventions
 
 # Testing Plan and Continuous Integration
 
