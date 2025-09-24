@@ -23,6 +23,7 @@ All the meetings minutes are logged [here](https://github.com/AlimuratDinch/Cool
 
 # Naming Conventions
 
+Click [here](https://github.com/AlimuratDinch/SwapStreet/wiki/Naming-Conventions)
 # Testing Plan and Continuous Integration
 
 # Security
