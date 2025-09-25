@@ -36,7 +36,7 @@
 - **Inputs/Outputs:**  
   - Input: User provides email/username + password.  
   - Output: Token/session created on success, error on failure.  
-- **User Flow (short):** User registers → password hashed with BCrypt → stored in DB → on login, entered password compared with stored hash.  
+<img width="723" height="382" alt="image" src="https://github.com/user-attachments/assets/2c464137-cf17-4f24-8f9e-d0a1e4daec6a" />
 
 ## 3. Risks & Security
 - **Risks:**  
