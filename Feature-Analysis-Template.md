@@ -36,7 +36,7 @@
 - **Inputs/Outputs:**  
   - Input: User provides email/username + password.  
   - Output: Token/session created on success, error on failure.  
-<img width="723" height="382" alt="image" src="https://github.com/user-attachments/assets/2c464137-cf17-4f24-8f9e-d0a1e4daec6a" />
+<img width="718" height="364" alt="image" src="https://github.com/user-attachments/assets/97fbb6da-7371-4d0e-99b5-9ce3b817a13f" />
 
 ## 3. Risks & Security
 - **Risks:**  
