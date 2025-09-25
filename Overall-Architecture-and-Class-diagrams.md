@@ -29,3 +29,7 @@ Instead of fully committing to either a monolithic or microservices architecture
 ---
 
 **Note**: I would include the gateway WebAPI within the monolith service to start. The diagram acts as an example and is subject to change.
+
+# Domain Model
+<img width="2001" height="1581" alt="image" src="https://github.com/user-attachments/assets/a5b649c4-f636-4794-a24c-6fb2ff42f542" />
+
