@@ -1,4 +1,4 @@
-# Backend Architecture Proposal - Monolith + MicroServices Hybrid
+# Backend Architecture - Monolith + MicroServices Hybrid
 
 [![CAP490-Architecture-Proposal-Nektarios.drawio(1).png](https://bookstack.nekzampehomelab.org/uploads/images/gallery/2025-09/scaled-1680-/cap490-architecture-proposal-nektarios-drawio1.png)](https://bookstack.nekzampehomelab.org/uploads/images/gallery/2025-09/cap490-architecture-proposal-nektarios-drawio1.png)
 
