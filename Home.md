@@ -32,4 +32,4 @@ Click [here](https://github.com/AlimuratDinch/SwapStreet/wiki/Naming-Conventions
 
 # Deployment Plan and Infrastructure
 
-# Missing knowledge and Independent Learning
+# [Missing knowledge and Independent Learning](https://github.com/AlimuratDinch/SwapStreet/wiki/Missing-knowledge-and-Independent-Learning)
