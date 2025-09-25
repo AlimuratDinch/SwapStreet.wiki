@@ -15,6 +15,6 @@
 - Monitoring & Logging: [Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/), [ELK Stack](https://www.elastic.co/what-is/elk-stack)
 
 # Project Management & Collaboration
-- Version Control: [Git](https://git-scm.com/) with [GitHub](https://github.com/) or [GitLab](https://about.gitlab.com/)
-- Issue Tracking: [Jira](https://www.atlassian.com/software/jira) or [GitHub Projects](https://github.com/features/issues)
+- Version Control: [Git](https://git-scm.com/) with [GitHub](https://github.com/)
+- Issue Tracking: [GitHub Projects](https://github.com/features/issues)
 - Documentation: [BookStack](https://www.bookstackapp.com/), [GitHub Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
