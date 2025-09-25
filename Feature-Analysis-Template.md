@@ -6,7 +6,7 @@
 
 ## 2. Details
 - **Inputs/Outputs:**  
-- **User Flow (short):**  
+- **User Flow (Quick diagram to show flow):**  
 
 ## 3. Risks & Security
 - **Risks:** (Tech/project risks + mitigations)  
