@@ -8,10 +8,10 @@
 
 # DevOps
 - Builds & Containerization: [Docker](https://www.docker.com/)
-- CI/CD: [GitHub Actions](https://github.com/features/actions) or [GitLab CI/CD](https://docs.gitlab.com/ee/ci/)
+- CI/CD: [GitHub Actions](https://github.com/features/actions)
 - Code Quality & Security: [SonarQube](https://www.sonarqube.org/)
 - Test Coverage: [Codecov](https://about.codecov.io/)
-- Deployment: [Kubernetes](https://kubernetes.io/) (optional, for scaling), [NGINX](https://nginx.org/) (reverse proxy/load balancing)
+- Deployment: [Kubernetes](https://kubernetes.io/) (for scaling), [NGINX](https://nginx.org/) (reverse proxy/load balancing)
 - Monitoring & Logging: [Prometheus](https://prometheus.io/), [Grafana](https://grafana.com/), [ELK Stack](https://www.elastic.co/what-is/elk-stack)
 
 # Project Management & Collaboration
