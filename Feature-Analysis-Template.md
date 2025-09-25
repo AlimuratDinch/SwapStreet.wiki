@@ -26,7 +26,7 @@
 - **Status:** (Planned/In Progress/Done)  
 
 # Example
-# Feature Analysis: Add Basic BCrypt Authentication
+## Feature Analysis: Add Basic BCrypt Authentication
 
 ## 1. Overview
 - **Description:** Implement user authentication in the backend using BCrypt to securely hash and verify passwords.  
