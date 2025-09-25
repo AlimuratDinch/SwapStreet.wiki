@@ -17,7 +17,7 @@ All the meetings minutes are logged [here](https://github.com/AlimuratDinch/Cool
 
 # Diversity statement
 
-# Overall Architecture and Class diagrams
+# [Overall Architecture and Class diagrams](https://github.com/AlimuratDinch/SwapStreet/wiki/Overall-Architecture-and-Class-diagrams)
 
 # Infrastructure and tools
 
