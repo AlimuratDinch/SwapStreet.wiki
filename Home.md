@@ -30,7 +30,15 @@ The platform relies on users to drive the main user experience. As such, the pla
 
 # Infrastructure and tools
 
-# [Naming Conventions](https://github.com/AlimuratDinch/SwapStreet/wiki/Naming-Conventions)
+# Naming Conventions
+
+## [Branch Naming Conventions](https://github.com/AlimuratDinch/SwapStreet/wiki/Naming-Conventions)
+
+## TypeScript Naming Conventions
+The application developers will build the application's frontend using TypeScript. All TypeScript code adheres to the [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html). This set of rules includes naming conventions for all identifiers in code.
+
+## C# Naming Conventions
+The application's backend will be in C#. Developers must be consistent with Google's coding style guides. All code adheres to the [C# at Google Style Guide](https://google.github.io/styleguide/csharp-style.html). This guide includes naming conventions for identifiers in code.
 
 # Testing Plan and Continuous Integration
 
