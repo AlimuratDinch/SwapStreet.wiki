@@ -5,9 +5,15 @@ All the meetings minutes are logged [here](https://github.com/AlimuratDinch/Cool
 
 # Risks
 
-# User consent and end-user license agreement
+# User Consent and End-user License Agreement
 
 # Legal and Ethical issues
+
+## Bad Actors
+The application aims to create a collaborative environment for all users. This platform expects clients and sellers to cooperate appropriately. A rating system for both buyers and sellers ensures to reinforce this collaboration. This system allows users to indicate which actors are disruptive in the user ecosystem. We understand that some users can abuse this system however. A group of users can direct bad ratings to the same user without justification. This situation would be unfair for the target of these attacks. Human intervention is necessary to understand the nuances at play in such cases. That is why we will rely on a moderation team to regulate our userbase. A report system is also available to inform the team of potential bad actors. Regardless, the rating system may put pressure on sellers to compete with others. This competition drives fair pricing and respect between parties in a transaction. We understand that external factors can influence this competition. Some sellers may feel excessive pressure to out-perform their peers. This situation may cause sellers to attack their peers via sending bad ratings. Sellers may also post dummy listings as effectively advertisements for their themselves. We hope that the team can notice and warn users engaging in such behaviors. Some sellers may even use inappropriate photos in the thumbnails of their listings. That is why the platform requires sellers to request their authentication. The moderation team will be responsible for verifying that potential sellers follow platform rules. In exchange, sellers will receive an authenticity badge after their authentication is successful.
+
+## User-generated Content
+The platform relies on users to drive the main user experience. As such, the platform cannot be responsible for any harm to its users. Users must agree to accept a legal contract acknowledging this non-responsibility. See the **User Consent and End-user License Agreement** section for more details.
 
 # Economic
 
