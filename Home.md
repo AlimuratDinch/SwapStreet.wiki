@@ -43,10 +43,10 @@ The application's backend will be in C#. Developers must be consistent with Goog
 # Testing Plan and Continuous Integration
 
 There are several  tasks that should be taken in order to improve the code quality and the structure it self such as `CICD` practices.
-First, we have included the vercel production that helps us to understand if our code works correctly
-Second, we have to integrate the the linters checks
-Third, we should have a SonarQube to mintiage any security and code duplication problems
-Fourth, we should include the test coverage check that should only pass if the test coverage is only above 80%
+- First, we have included the vercel production that helps us to understand if our code works correctly
+- Second, we have to integrate the the linters checks
+- Third, we should have a SonarQube to mintiage any security and code duplication problems
+- Fourth, we should include the test coverage check that should only pass if the test coverage is only above 80%
 
 ## Task Breakdown:
 
