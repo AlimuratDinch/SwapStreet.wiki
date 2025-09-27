@@ -24,6 +24,8 @@ The platform relies on users to drive the main user experience. As such, the pla
 
 # Personas
 
+# Wireframes
+
 # Diversity statement
 
 # [Overall Architecture and Class diagrams](https://github.com/AlimuratDinch/SwapStreet/wiki/Overall-Architecture-and-Class-diagrams)
