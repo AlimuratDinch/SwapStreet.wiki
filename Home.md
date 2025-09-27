@@ -22,7 +22,7 @@ The platform relies on users to drive the main user experience. As such, the pla
 
 # Budget
 
-# Personnas
+# Personas
 
 # Diversity statement
 
