@@ -60,6 +60,16 @@ For monetization, the platform could generate revenue through small transaction 
 
 ## 9. Diversity statement
 
+### 9.1 Our app is designed with equity and diversity at its core. We believe that fashion should be accessible, inclusive, and representative of all people, regardless of body type, gender identity, race, or cultural background. To achieve this, our system includes several features and guiding principles.
+### 9.2 Inclusive AI Try-On Feature
+Users can upload their own photos or choose from a diverse set of models that represent different skin tones, body shapes, and abilities. The AI is trained with fairness in mind, ensuring that clothing is rendered accurately across diverse users without bias toward certain appearances.
+### 9.3 Fair Marketplace Practices
+We will encourage diverse sellers and buyers by promoting equitable visibility of listings, rather than privileging only certain sellers or brands. Policies will be in place to prevent discriminatory language, exclusionary practices, or harassment on the platform.
+### 9.4 Continuous Improvement and Feedback
+We recognize that equity and diversity require ongoing effort. Our system will include feedback channels where users can share experiences, allowing us to address concerns and continually improve inclusivity.
+
+Through these measures, our platform seeks not only to create a safe and fair space for fashion resale, but also to celebrate the diversity of the community it serves.
+
 ## 10. [Overall Architecture and Class diagrams](https://github.com/AlimuratDinch/SwapStreet/wiki/Overall-Architecture-and-Class-diagrams)
 
 ## 11. Infrastructure and tools
