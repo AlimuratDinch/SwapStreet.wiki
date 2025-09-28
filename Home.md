@@ -53,6 +53,7 @@ For monetization, the platform could generate revenue through small transaction 
 ## 6. Budget
 
 ## 7. Personas
+[CANVA](https://www.canva.com/design/DAGzLk-fJYI/itodc5JNI9x8FhRHpcPu0g/view?utm_content=DAGzLk-fJYI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf98170f1e9)
 
 ## 8. Wireframes
 [FIGMA](https://www.figma.com/design/zFADg022kdsO726s1qyvpK/SOEN-490---Wireframes?node-id=0-1&t=fhXe75ToLTk2WJ87-1)
