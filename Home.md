@@ -1,9 +1,36 @@
 Welcome to the CoolRepoName wiki!
 
 # Meeting Minutes
-All the meetings minutes are logged [here](https://github.com/AlimuratDinch/CoolRepoName/wiki/Meeting-Minutes)
+All the meetings minutes are logged [here](https://github.com/AlimuratDinch/CoolRepoName/wiki/Meeting-Minutes).
 
 # Risks
+- **Not enough listings**
+  - _Mitigation_: Partner with local thrift stores or small companies to grow the initial inventory. Could also offer incentives (reduced fees, offer sales) to early users
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Accuracy of AI powered virtual try on**
+  - _Mitigation_: Start with a simplified version (measurement-based) before moving to full body images. Could also start with 2D before generating 3D interactive pictures. Provide disclaimers and feedback loops to improve accuracy over time.
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Trust and safety in second-hand transactions** (unreliable sellers, misrepresented items)
+  - _Mitigation_: Implement a seller reputation system, buyer protection policies, in-app chat between buyer and seller for additional questions and optional item verification processes (photo checks, verified badges, AI checks, etc.).
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Sustainability promises questioned** (users may doubt the real impact)
+  - _Mitigation_: Provide clear metrics (ex: CO2 saved per purchase) with verified data sources to support sustainability tracking.
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Scalability of operations and shipping** (handling deliveries can be complex and costly)
+  - _Mitigation_: Start with buyer-seller coordinated meet-ups, followed by buyer-seller shipping, and then later explore integration with trusted third-party providers.
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Challenges with bidding/auction model** (ex: conflicts, bidding wars, non-serious bids)
+  - _Mitigation_: Require secure payment holds for bids, allow sellers to set minimum prices and include clear buyer protection/refund policies
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Revenue model adoption** (users may resist fees or subscriptions)
+  - _Mitigation_: Try all the different options we mentioned in the description above, as well as asking the users themselves what they prefer. Introduce premium options carefully once user base grows.
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Limitations in AI driven outfit builder** (might suggest irrelevant combinations)
+  - _Mitigation_: Start simple (rules & filters), improve with user feedback.
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+- **Inaccuracy in personalized recommendations** (may feel mismatched or intrusive)
+  - _Mitigation_: Keep recommendations simple, let users adjust or opt out.
+  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
 
 # User Consent and End-user License Agreement
 
@@ -19,6 +46,9 @@ This project will make use of artificial intelligence for one of its features. T
 The platform relies on users to drive the main user experience. As such, the platform cannot be responsible for any harm to its users. Users must agree to accept a legal contract acknowledging this non-responsibility. See the [User Consent and End-user License Agreement](https://github.com/AlimuratDinch/SwapStreet/wiki#user-consent-and-end-user-license-agreement) section for more details.
 
 # Economic
+On the sustainability part, our platform creates a positive environmental impact by extending the lifecycle of clothing, reducing textile waste and lowering the demand for new production. By promoting second-hand fashion, we help cut carbon emissions, conserve water and raw materials and support a circular economy that prioritizes reuse over disposal. These savings are displayed on the platform through graphs that highlight both the project’s total environmental impact and each user’s individual contribution on their profile.
+
+For monetization, the platform could generate revenue through small transaction fees on successful sales, premium seller subscriptions that would offer enhanced listing and promotion tools, partnerships with thrift stores or other brand and possibly having banner ads on the platform. Exploring these alternatives would allow the platform to remain scalable, user-friendly and adaptable while aligning with modern expectations of trust, personalization and accessibility in online fashion, while making the experience more interactive and enjoyable.
 
 # Budget
 
