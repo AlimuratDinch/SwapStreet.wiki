@@ -81,9 +81,9 @@ There are several tasks that should be taken in order to improve the code qualit
 - Third, we should have a SonarQube to mitigate any security and code duplication problems
 - Fourth, we should include the test coverage check that should only pass if the test coverage is only above 80%
 
-### 13.1 Task Breakdown:
+### 13.1 Task Breakdown
 
-#### 13.1.1 CICD:
+#### 13.1.1 CICD
 - https://github.com/AlimuratDinch/SwapStreet/issues/117
 - https://github.com/AlimuratDinch/SwapStreet/issues/119
 
