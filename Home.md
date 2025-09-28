@@ -55,6 +55,7 @@ For monetization, the platform could generate revenue through small transaction 
 ## 7. Personas
 
 ## 8. Wireframes
+[FIGMA](https://www.figma.com/design/zFADg022kdsO726s1qyvpK/SOEN-490---Wireframes?node-id=0-1&t=fhXe75ToLTk2WJ87-1)
 
 ## 9. Diversity statement
 
