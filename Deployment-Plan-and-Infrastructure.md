@@ -1,0 +1,37 @@
+Our deployment plan is designed to ensure smooth delivery, testing, and scaling of the application as it moves from development to production. The system is built with Next.js for the frontend and containerized using Docker, which allows consistent deployments across environments.
+
+# Deployment Infrastructure
+
+Containerization: Docker is used to package the application and its dependencies for reliable execution across different environments.
+
+Hosting: The application can be deployed on a container-friendly platform (e.g., cloud-based service or self-hosted server).
+
+CI/CD Pipeline: A basic continuous integration and deployment workflow will automate builds, testing, and releases.
+
+Scalability: Future infrastructure planning allows for horizontal scaling of containers and integration with load balancers if usage grows.
+
+# Release Strategy
+
+Since SwapStreet is being developed as a startup project, our release approach follows staged rollouts:
+
+Internal Release – The development team tests deployments to ensure functionality and stability.
+
+Family & Friends Release – A small, trusted group is invited to try the platform and provide feedback on usability.
+
+Alpha Release – A controlled set of early users test critical workflows and provide real-world feedback.
+
+Beta Release – A wider audience is invited, allowing us to uncover performance, usability, and scalability issues.
+
+Full Release – Once the system is stable and refined, the application will be made publicly available.
+
+# Deployment Record
+
+Each release will be documented, noting:
+
+Deployment version and date
+
+Environment details (infrastructure, hosting, and configurations)
+
+Key changes or features introduced
+
+Feedback collected and action items for improvement
