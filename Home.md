@@ -290,17 +290,17 @@ k6 is a modern, open-source load testing tool designed for developers and DevOps
 
 Reasons to use k6:
 
-Developer-friendly: Test scripts are written in JavaScript, making them easy to create, maintain, and version-control.
+-Developer-friendly: Test scripts are written in JavaScript, making them easy to create, maintain, and version-control.
 
-Powerful reporting: Integrates seamlessly with Grafana and Prometheus for real-time monitoring and visualization.
+-Powerful reporting: Integrates seamlessly with Grafana and Prometheus for real-time monitoring and visualization.
 
-CI/CD integration: Works smoothly with GitHub Actions, Jenkins, and other CI/CD tools for automated performance testing.
+-CI/CD integration: Works smoothly with GitHub Actions, Jenkins, and other CI/CD tools for automated performance testing.
 
-Lightweight and efficient: Built in Go, allowing high concurrency with low resource usage.
+-Lightweight and efficient: Built in Go, allowing high concurrency with low resource usage.
 
-Scalable testing: Supports both local execution and distributed testing through k6 Cloud or Docker.
+-Scalable testing: Supports both local execution and distributed testing through k6 Cloud or Docker.
 
-Rich metrics: Provides detailed performance metrics such as latency, throughput, and error rates, with support for custom thresholds.
+-Rich metrics: Provides detailed performance metrics such as latency, throughput, and error rates, with support for custom thresholds.
 
 Ideal for testing .NET APIs, Next.js backend endpoints, and REST or GraphQL services before production deployment.
 
