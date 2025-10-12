@@ -282,6 +282,27 @@ There are several tasks that should be taken in order to improve the code qualit
 With our application consisting of a three-container architecture (frontend, backend, database), we will implement multiple layers of protection in each for maximum security. The frontend built on Next.js will use HTTPS authentication to protect user sessions and will ensure input validation across the application to protect against any possible injection attacks. The backend will handle authentication, authorization and all the application logic which will send information between containers over a private Docker network. Additionally, it will ensure that the virtual try-on feature as well as the chats are prevented from misuse. The Postgres database will be secured with role-based permissions paired additionally with sensible information encryption and possible anonymisation. 
 
 ## 15. Performance
+To access the performance of our application, we will use k6 (by Grafana Labs).
+
+Why Use k6 (by Grafana Labs)
+
+k6 is a modern, open-source load testing tool designed for developers and DevOps teams to test the performance and reliability of APIs, microservices, and web applications.
+
+Reasons to use k6:
+
+Developer-friendly: Test scripts are written in JavaScript, making them easy to create, maintain, and version-control.
+
+Powerful reporting: Integrates seamlessly with Grafana and Prometheus for real-time monitoring and visualization.
+
+CI/CD integration: Works smoothly with GitHub Actions, Jenkins, and other CI/CD tools for automated performance testing.
+
+Lightweight and efficient: Built in Go, allowing high concurrency with low resource usage.
+
+Scalable testing: Supports both local execution and distributed testing through k6 Cloud or Docker.
+
+Rich metrics: Provides detailed performance metrics such as latency, throughput, and error rates, with support for custom thresholds.
+
+Ideal for testing .NET APIs, Next.js backend endpoints, and REST or GraphQL services before production deployment.
 
 ## 16. Deployment Plan and Infrastructure
 
