@@ -284,7 +284,7 @@ With our application consisting of a three-container architecture (frontend, bac
 ## 15. Performance
 To access the performance of our application, we will use k6 (by Grafana Labs).
 
-Why Use k6 (by Grafana Labs):
+Why Use k6 (by Grafana Labs):  
 k6 is a modern, open-source load testing tool designed for developers and DevOps teams to test the performance and reliability of APIs, microservices, and web applications.
 
 - Developer-friendly: Test scripts are written in JavaScript, making them easy to create, maintain, and version-control.
