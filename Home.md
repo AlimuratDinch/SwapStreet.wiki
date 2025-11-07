@@ -298,7 +298,7 @@ Ideal for testing .NET APIs, Next.js backend endpoints, and REST or GraphQL serv
 
 ## 16. Deployment Plan and Infrastructure
 
-<img width="3084" height="2204" alt="image" src="https://github.com/user-attachments/assets/d727eab2-dc98-480d-a618-eb1f8605ce9f" />
+<img width="1000" height="1500" alt="image" src="https://github.com/user-attachments/assets/d727eab2-dc98-480d-a618-eb1f8605ce9f" />
 
 
 ## 17. [Missing knowledge and Independent Learning](https://github.com/AlimuratDinch/SwapStreet/wiki/Missing-knowledge-and-Independent-Learning)
