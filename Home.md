@@ -34,7 +34,91 @@ All the meetings minutes are logged [here](https://github.com/AlimuratDinch/Cool
 
 ## 3. User Consent and End-user License Agreement
 
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+### 3.1 Purpose of This Document
+
+This agreement explains how SwapStreet is intended to be used, the responsibilities of users when interacting with the platform, and the terms under which the platform is developed and provided.
+
+SwapStreet is a web and mobile marketplace for buying and selling second-hand and refurbished clothing. The platform promotes accessible fashion and encourages sustainable reuse.
+
+### 3.2 Eligibility
+
+The platform is intended for users aged 13 or older.
+Users under the age of legal majority should have guidance or permission from a parent or guardian.
+
+### 3.3 User Responsibilities
+
+Users who create listings or make purchases are responsible for:  
+- Providing accurate information about items.  
+- Acting honestly and respectfully toward other users.  
+- Using the platform in accordance with applicable laws.  
+- Users should secure their account credentials and report any unauthorized activity if noticed.  
+
+### 3.4 User Content
+Users may upload photos, descriptions, and item details. By posting content, users confirm that:  
+- They have the right to sell or display the item.  
+- The material does not infringe on others’ rights.  
+- Descriptions are truthful regarding condition and authenticity.  
+- SwapStreet may display this content within the platform solely for the purpose of operating and showcasing listings.  
+
+### 3.5 Acceptable and Unacceptable Use
+
+Allowed:
+- Listing second-hand or refurbished clothing items for sale.  
+- Browsing, purchasing, and communicating with other users.  
+
+Not Allowed:
+- Listing counterfeit, stolen, or misrepresented items.  
+- Harassment, fraud, or misleading communication.  
+- Attempts to damage, disrupt, or exploit the platform or its users.   
+
+Misuse may lead to account restriction or removal if such features are active.
+
+### 3.6 Transactions and Interactions
+
+SwapStreet may facilitate communication or discovery between buyers and sellers. However:
+- The platform does not guarantee item quality or successful delivery.  
+- Users are responsible for confirming item condition and negotiating exchanges.  
+- Disputes between users should be resolved directly unless structured dispute tools are added later.  
+
+### 3.7 Data and Privacy
+To operate the platform, SwapStreet may store:
+- Basic account details (e.g., username, email)  
+- Listing information and public uploads  
+- Platform usage patterns (for feature improvement)   
+
+Data is used for functionality and user experience enhancement. It is not sold to external advertisers.  
+
+Optional features, such as AI outfit visualization, may request additional images or measurements only to provide that specific feature.
+
+A more detailed Privacy Policy can be found on the platform itself.
+
+### 3.8 Intellectual Property
+
+User-generated content remains the property of the user, but is permitted to be displayed within SwapStreet for listing and marketplace purposes.
+
+### 3.9 No Warranty
+
+SwapStreet is provided as a developing platform. There may be:
+- Bugs or incomplete features  
+- Periodic downtime  
+- Evolving layouts or functionality  
+
+Users interact with the platform at their own discretion.
+
+### 3.10 Limitation of Liability
+
+The SwapStreet development team is not responsible for:
+- Financial losses from user-to-user transactions  
+- Inaccurate item descriptions  
+- Technical issues, data loss, or unauthorized access  
+
+### 3.11 Termination of Use
+
+Access to the platform may be limited or removed if a user violates this agreement or uses the platform in harmful or unlawful ways.
+
+### 3.12 Updates to This Agreement
+
+This document may be revised during the project’s growth or deployment stages. Any updates reflect improvements, feature expansions, or policy clarifications.
 
 
 
