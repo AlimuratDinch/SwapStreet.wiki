@@ -40,7 +40,7 @@ Feedback collected and action items for improvement
 
 ### R1: Internal/friends and family
 
-### R2: Private server hosted with cloudflare following the diagram below:
+### R2: Private server hosted with cloudflare ( alpha-beta ) following the diagram below:
 
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/d727eab2-dc98-480d-a618-eb1f8605ce9f" />
 
