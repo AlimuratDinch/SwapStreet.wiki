@@ -207,7 +207,7 @@ k6 is a modern, open-source load testing tool designed for developers and DevOps
 
 Ideal for testing .NET APIs, Next.js backend endpoints, and REST or GraphQL services before production deployment.
 
-## 16. Deployment Plan and Infrastructure
+## 16. [Deployment Plan and Infrastructure](https://github.com/AlimuratDinch/SwapStreet/wiki/Deployment-Plan-and-Infrastructure)
 
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/d727eab2-dc98-480d-a618-eb1f8605ce9f" />
 
