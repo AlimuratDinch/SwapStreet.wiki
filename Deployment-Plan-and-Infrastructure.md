@@ -37,4 +37,13 @@ Key changes or features introduced
 Feedback collected and action items for improvement
 
 
+
+##R1: Internal/friends and family
+
+##R2: Private server hosted with cloudflare following the diagram below:
+
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/d727eab2-dc98-480d-a618-eb1f8605ce9f" />
+
+Will require performance testing using K6 to determine how much it can handle. Can always be used as a test production environment even during Release 3 if we do move over to a cloud based service.
+
+##R3: Possible integration with cloud services such as AWS depending on needs.
