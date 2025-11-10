@@ -140,6 +140,7 @@ On the sustainability part, our platform creates a positive environmental impact
 For monetization, the platform could generate revenue through small transaction fees on successful sales, premium seller subscriptions that would offer enhanced listing and promotion tools, partnerships with thrift stores or other brand and possibly having banner ads on the platform. Exploring these alternatives would allow the platform to remain scalable, user-friendly and adaptable while aligning with modern expectations of trust, personalization and accessibility in online fashion, while making the experience more interactive and enjoyable.
 
 ## 6. Budget
+> Create a table estimating your costs, eg cloud. If you get free compute, include this in a separate column.
 
 ## 7. [Personas](https://www.canva.com/design/DAGzLk-fJYI/itodc5JNI9x8FhRHpcPu0g/view?utm_content=DAGzLk-fJYI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf98170f1e9)
 
