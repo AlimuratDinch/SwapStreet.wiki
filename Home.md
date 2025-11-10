@@ -159,7 +159,7 @@ Through these measures, our platform seeks not only to create a safe and fair sp
 
 ## 10. [Overall Architecture and Class diagrams](https://github.com/AlimuratDinch/SwapStreet/wiki/Overall-Architecture-and-Class-diagrams)
 
-## 11. Infrastructure and tools
+## 11. [Infrastructure and tools](https://github.com/AlimuratDinch/SwapStreet/wiki/Infrastructure-and-tools)
 
 ## 12. Naming Conventions
 
