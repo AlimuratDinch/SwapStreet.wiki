@@ -140,7 +140,17 @@ On the sustainability part, our platform creates a positive environmental impact
 For monetization, the platform could generate revenue through small transaction fees on successful sales, premium seller subscriptions that would offer enhanced listing and promotion tools, partnerships with thrift stores or other brand and possibly having banner ads on the platform. Exploring these alternatives would allow the platform to remain scalable, user-friendly and adaptable while aligning with modern expectations of trust, personalization and accessibility in online fashion, while making the experience more interactive and enjoyable.
 
 ## 6. Budget
-> Create a table estimating your costs, eg cloud. If you get free compute, include this in a separate column.
+
+| Activity | Cost | Notes |
+| :--- | :--: | ---: |
+| Developer pay (Iteration 1) | 2459.34 CAD | [Iteration 1](https://github.com/AlimuratDinch/SwapStreet/releases/tag/Iteration1) |
+| Developer pay (Iteration 2) | 3184.53 CAD | [Iteration 2](https://github.com/AlimuratDinch/SwapStreet/releases/tag/Iteration2) |
+| Developer pay (Iteration 3) | 1292.73 CAD | [Iteration 3](https://github.com/AlimuratDinch/SwapStreet/releases/tag/Iteration3) |
+| Developer pay (Iteration 4) | 1292.73 CAD | Iteration 4 |
+| Benchmarking APIs | 120 x 0.039 = 4.68 CAD | Actual cost incurred |
+| Domain name | 9 CAD | Actual cost incurred |
+| Total | 8229.33 CAD | This is an estimate based on costs incurred + any expected costs which would have occurred |
+
 
 ## 7. [Personas](https://www.canva.com/design/DAGzLk-fJYI/itodc5JNI9x8FhRHpcPu0g/view?utm_content=DAGzLk-fJYI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hf98170f1e9)
 
