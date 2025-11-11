@@ -78,7 +78,7 @@ Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Jainam Shah, Ryad A
 - Risks assignment
 
 ### Length
-1h 
+2h 
 
 
 
@@ -111,7 +111,7 @@ Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Jainam Shah, Ryad A
 - Develop prototype in Iteration 1
 
 ### Length
-1h 
+1h30mins 
 
 
 
@@ -174,7 +174,7 @@ Wiki Tasks
 - Missing Knowledge & Independent Learning → Azmi, Evan
 
 ### Length
-1h 
+1h30mins 
 
 # Meeting #5: Project Discussion (01-10-2025)
 ### Attendees:
@@ -228,7 +228,7 @@ Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teb
 - Images storage in database (URLs, binary)
 
 ### Length
-1h
+1h30mins 
 
 # Meeting #7 (15-10-2025):
 ### Attendees:
@@ -251,7 +251,7 @@ Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teb
 - Issue description - good practice is to populate all the fields, add a description and acceptance criteria, and assign people.
 
 ### Length
-1h
+1h30mins 
 
 # Meeting #8 (22-10-2025)
 ### Attendees:
@@ -333,4 +333,4 @@ Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teb
 - Top 5 tests: Ryad
 
 ### Length
-1h
+2h
