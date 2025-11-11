@@ -176,3 +176,161 @@ Wiki Tasks
 ### Length
 1h 
 
+# Meeting #5: Project Discussion (01-10-2025)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- Quick retrospective review of what we did well and what we did wrong last iteration. (15 min)
+- Iteration 2: what we expect to accomplish, further division of tasks ( 25 min )
+- Iteration 3: soft planning, just what features we expect to be done ( what iteration 2 will lead into ) ( 20 min )
+- Adding the backend finally please (yes ? 1min : 20min)
+- Review Repo Setup checklist (5 min)
+
+
+### Meeting Discussion/Notes
+- Avoid long pull requests, review asap,
+- Timebox topics during meetings,
+- Cheat sheet for commands,
+- Delete branches,
+- Fix Dockerfile (William),
+- Items (Front and backend) (William),
+- Nek (users, login),
+- Backend support, session tokens (Evan, Jainam),
+- Search (Joseph),
+- US-10 (Azmi, Ali),
+- Landing Page (Marc),
+- Unit testing (Ali, Unit Testing),
+- Maestro (Ryad could help US-10?).
+
+### Length
+1h
+
+# Meeting #6: Project Discussion (08-10-2025)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- [Very Important] Review PRs FAST (author: Mysterious man, Vraiment pas Azmi...)
+- Each person progress in the past week,
+- Meeting Oct. 9 with prof 2:30-2:45
+- Where/how do we store sellers' pfp, banner, etc..
+
+### Meeting Discussion/Notes
+- PRs REVIEWING FASTER AND MORE
+- SonarQube discussion (to be integrated this iteration)
+- Testing Bugs / Fixes
+- Initialization of the seller page (frontend focus, no connection to backend)
+- Document more meetings, not only weekly meetings
+- Fixing Docker issues for everyone
+- Backend progression (starting auth, overall user flow, tokens/sessions, different databases and their functionalities, etc.)
+- Maestro inclusion
+- Images storage in database (URLs, binary)
+
+### Length
+1h
+
+# Meeting #7 (15-10-2025):
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- Virtual AI Try-On Feature UPDATE ( Jainam ) ( 30min )
+- Iteration 2 retrospective review
+- Stand-up ( mention what you are working on, see if anyone is blocked )
+
+### Meeting Discussion/Notes
+- AI features: which API to choose - cheaper?
+- Business models: particular number of try-ons per user based on their usage and buying of clothes, premium subscription Environment impact: waste and impact on environment, our purpose in hypocrisy.
+- Talk about environmental impact
+- Personalized recommendation -> based on seasons, clothing styles, etc., Business model -> ads before virtual try-on, service fees?
+- Trying out virtual try on with cp-vton and min.io
+- Business model (extra) -> more tokens included in premium users, possibility to also buy ONLY tokens if you dont want to pay for premium?
+- Tasks per iteration for every person?
+- Issue with Windows/Mac for changes appearing and not able to run with Docker for reviews - let one person using each OS try it out. 
+- Issue description - good practice is to populate all the fields, add a description and acceptance criteria, and assign people.
+
+### Length
+1h
+
+# Meeting #8 (22-10-2025)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- Onboard Amr
+- Mention what were working on, any blockers ( lets keep it short we all have midterms)
+
+### Meeting Discussion/Notes
+- Meeting Cancelled for Midterm 
+### Length
+1h
+
+# Meeting #9 (29-10-2025)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- Retrospective Iteration 3 (20 min)
+- Backend Code Coverage Issue (10 min)
+- Release 1 (Marc, 30 minutes):
+- Frontend toggle
+- Professor Expectations
+- PRs: specific line + quality + discussion
+- USs 15:50-25:00 (+ story points) || 32:32 → Wiki Acceptance Tests 390 || 34:34-35:40 → Estimations || User Data (Marc) + feature data tracking 40:55-42:30 (later Releases) || App User Logs (how your system is being used, Microsoft Clarity?) ||  Tie individual [TASK] to actual US 
+
+### Meeting Discussion/Notes
+- Nek -> Refactor and clean project root code/bloat, add auth to frontend, Photobucket
+- Bug: William's environment doesn't work
+- Add estimates to each subtask in task breakdown
+- Add story points for each task if missing
+
+### Length
+1h
+
+# Meeting #10 (05-11-2025)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- Discuss Release 1
+
+### Meeting Discussion/Notes
+- New When2Meet for reschedule meeting
+- Mitigation of risks: AI
+- Graphs, compare AIs on performance, quality, price.
+- Demo Video
+- Sunday record video 3pm
+- Add more design docs ( Attach to user stories/tasks )
+- MAKE SURE ALL TASKS ARE LINKED TO A USER STORY
+- Add all User Stories to Backlog.
+- MAKE SURE ALL USER STORIES/TASKS ARE FILLED IN PROPERLY
+- Deployment figure it out 
+- Add backend Auth Diagram
+- EULA needs to be fixed - AI slop
+- Look into failed to fetch
+- Refactor- Clean up extra code garbage in root
+- Fix board for next iteration 
+
+### PRESENTATION DIVISION OF WORK: 
+- 5-minute product demo: Joseph,
+- Introduction: Alimurat,
+- Description of problem and domain: Marc,
+- Major Features: Marc,
+- Deployment and User Feedback: Nek + Marc,
+- Continued/Future rollout: Nek,
+- Economics: Marc,
+- Societal Risks & mitigations: William,
+- Equity & Diversity: Azmi,
+- Planning & Cost: Jainam,
+- Architecture & Domain Diagrams: Evan, Nektarios
+- Justification for frameworks and libraries: Bulat,
+- Engineering tools: Bulat,
+- Testing & Validation: Ryad,
+- Readme & other documentation: Marc,
+- Code walkthrough: Nek & Jainam & Ryad,
+- Top 5 most files: Nek & Jainam,
+- Top 5 tests: Ryad
+
+### Length
+1h
