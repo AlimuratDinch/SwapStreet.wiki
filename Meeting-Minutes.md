@@ -204,7 +204,7 @@ Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teb
 - Maestro (Ryad could help US-10?).
 
 ### Length
-1h
+1h30mins 
 
 # Meeting #6: Project Discussion (08-10-2025)
 ### Attendees:
