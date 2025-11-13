@@ -156,33 +156,35 @@ For monetization, the platform could generate revenue through small transaction 
 
 ## 8. [Wireframes](https://www.figma.com/design/zFADg022kdsO726s1qyvpK/SOEN-490---Wireframes?node-id=0-1&t=fhXe75ToLTk2WJ87-1)
 
-## 9. Diversity statement
+## 9. [UI Mockups](https://www.figma.com/design/DVWbrNAPZUSDtF58XfiZOh/SOEN-490---UI-Mockups?node-id=0-1&t=RW7l2EGrxxhYB10X-1)
+
+## 10. Diversity statement
 
 Our app is designed with equity and diversity at its core. We believe that fashion should be accessible, inclusive, and representative of all people, regardless of body type, gender identity, race, or cultural background. To achieve this, our system includes several features and guiding principles.
-### 9.1 Inclusive AI Try-On Feature
+### 10.1 Inclusive AI Try-On Feature
 Users can upload their own photos or choose from a diverse set of models that represent different skin tones, body shapes, and abilities. The AI is trained with fairness in mind, ensuring that clothing is rendered accurately across diverse users without bias toward certain appearances.
-### 9.2 Fair Marketplace Practices
+### 10.2 Fair Marketplace Practices
 We will encourage diverse sellers and buyers by promoting equitable visibility of listings, rather than privileging only certain sellers or brands. Policies will be in place to prevent discriminatory language, exclusionary practices, or harassment on the platform.
-### 9.3 Continuous Improvement and Feedback
+### 10.3 Continuous Improvement and Feedback
 We recognize that equity and diversity require ongoing effort. Our system will include feedback channels where users can share experiences, allowing us to address concerns and continually improve inclusivity.
 
 Through these measures, our platform seeks not only to create a safe and fair space for fashion resale, but also to celebrate the diversity of the community it serves.
 
-## 10. [Overall Architecture and Class diagrams](https://github.com/AlimuratDinch/SwapStreet/wiki/Overall-Architecture-and-Class-diagrams)
+## 11. [Overall Architecture and Class diagrams](https://github.com/AlimuratDinch/SwapStreet/wiki/Overall-Architecture-and-Class-diagrams)
 
-## 11. [Infrastructure and tools](https://github.com/AlimuratDinch/SwapStreet/wiki/Infrastructure-and-tools)
+## 12. [Infrastructure and tools](https://github.com/AlimuratDinch/SwapStreet/wiki/Infrastructure-and-tools)
 
-## 12. Naming Conventions
+## 13. Naming Conventions
 
-### 12.1 [Branch Naming Conventions](https://github.com/AlimuratDinch/SwapStreet/wiki/Naming-Conventions)
+### 13.1 [Branch Naming Conventions](https://github.com/AlimuratDinch/SwapStreet/wiki/Naming-Conventions)
 
-### 12.2 TypeScript Naming Conventions
+### 13.2 TypeScript Naming Conventions
 The application developers will build the application's frontend using TypeScript. All TypeScript code adheres to the [Google TypeScript Style Guide](https://google.github.io/styleguide/tsguide.html). This set of rules includes naming conventions for all identifiers in code.
 
-### 12.3 C# Naming Conventions
+### 13.3 C# Naming Conventions
 The application's backend will be in C#. Developers must be consistent with Google's coding style guides. All code adheres to the [C# at Google Style Guide](https://google.github.io/styleguide/csharp-style.html). This guide includes naming conventions for identifiers in code.
 
-## 13. Testing Plan and Continuous Integration
+## 14. Testing Plan and Continuous Integration
 
 There are several tasks that should be taken in order to improve the code quality and the structure itself, such as `CICD` practices.
 - First, we have included the vercel production that helps us to understand if our code works correctly
@@ -190,19 +192,19 @@ There are several tasks that should be taken in order to improve the code qualit
 - Third, we should have a SonarQube to mitigate any security and code duplication problems
 - Fourth, we should include the test coverage check that should only pass if the test coverage is only above 80%
 
-### 13.1 Task Breakdown
+### 14.1 Task Breakdown
 
-#### 13.1.1 CICD
+#### 14.1.1 CICD
 - https://github.com/AlimuratDinch/SwapStreet/issues/116
 
 ##### SonarQube
 - The test coverage should be above 80%
 - The Duplication should be less or equal to 3%
 
-## 14. Security
+## 15. Security
 With our application consisting of a three-container architecture (frontend, backend, database), we will implement multiple layers of protection in each for maximum security. The frontend built on Next.js will use HTTPS authentication to protect user sessions and will ensure input validation across the application to protect against any possible injection attacks. The backend will handle authentication, authorization and all the application logic which will send information between containers over a private Docker network. Additionally, it will ensure that the virtual try-on feature as well as the chats are prevented from misuse. The Postgres database will be secured with role-based permissions paired additionally with sensible information encryption and possible anonymisation. 
 
-## 15. Performance
+## 16. Performance
 To access the performance of our application, we will use k6 (by Grafana Labs).
 
 Why Use k6 (by Grafana Labs):  
@@ -217,6 +219,6 @@ k6 is a modern, open-source load testing tool designed for developers and DevOps
 
 Ideal for testing .NET APIs, Next.js backend endpoints, and REST or GraphQL services before production deployment.
 
-## 16. [Deployment Plan and Infrastructure](https://github.com/AlimuratDinch/SwapStreet/wiki/Deployment-Plan-and-Infrastructure)
+## 17. [Deployment Plan and Infrastructure](https://github.com/AlimuratDinch/SwapStreet/wiki/Deployment-Plan-and-Infrastructure)
 
-## 17. [Missing knowledge and Independent Learning](https://github.com/AlimuratDinch/SwapStreet/wiki/Missing-knowledge-and-Independent-Learning)
+## 18. [Missing knowledge and Independent Learning](https://github.com/AlimuratDinch/SwapStreet/wiki/Missing-knowledge-and-Independent-Learning)
