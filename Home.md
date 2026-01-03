@@ -42,8 +42,7 @@ SwapStreet is a web and mobile marketplace for buying and selling second-hand an
 
 ### 3.2 Eligibility
 
-The platform is intended for users aged 13 or older.
-Users under the age of legal majority should have guidance or permission from a parent or guardian.
+The platform is intended for users aged 18 or older.
 
 ### 3.3 User Responsibilities
 
