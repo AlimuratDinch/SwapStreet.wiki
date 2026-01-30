@@ -334,3 +334,142 @@ Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teb
 
 ### Length
 2h
+
+# Meeting #11 (13-11-2025)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- Major refactors needed for better consistency ( for both frontend and backend). Possibility to implement a react component library for consistency and speeding up development.
+- Disconnect between frontend and backend ( lack of cohesion, inconsistent models )
+- ERD Diagram needs to be created , single source of truth for frontend/backend development.
+
+### Meeting Discussion/Notes
+- Issue in backend, inconsistency in frontend and backend
+- Use annotations for tables 
+- Set rules to follow for code consistency 
+- Implementing react component library? - to speed up development and give the app a consistent look (ex [ui.shadcn.com](http://ui.shadcn.com/) — OR — [Radix-ui.com](http://radix-ui.com/))
+- Alternatively we build all the components ourselves and implement design patterns 
+- Refactor the backend to match domain model
+- Need to generate ERD 
+- Backend replicates ERD and frontend refers to ERD for expected return from calls 
+- Buddy up backend and front end teams of 2-3 to improve communication. Ensures members are all fully aware of requirements.
+- Profile: Aliz & William: Tie profile to auth users, Add missing fields from diagram spec
+- Virtual Try on (Closet): Marc & Jainam
+- Create Listing: Azmi & Joseph: Update model to match diagram
+- Search & Filter: Evan & Joseph
+- Wishlist: Bulat & Alimurat
+- CI/CD: Alimurat 
+- ER diagram: Nek, Jainam, William
+- Playwright testing scripts: Ryad
+- Auth: Nek: Email service, Secure cookies
+Refactor Auth, 
+Access token react storage
+- US 25.5: Amir 
+ 
+
+- Add names as assignees to epics & sub user stories 
+- If we have time later on after major features are completed, we can consider implementing shipping (outsourced or similar idea)
+- For now we stick to a chat where when an agreement is reached we facilitate setting up a meetup time and place. 
+- Move future meetings to 6:15pm 
+- When seller logs in, request location and tie it into the listings they create so that when we search, the results appear within a location radius
+- General area based on city
+- Filtering browse page by location 
+- TBD on if we use Zip/postal code instead of general city.
+
+### Length
+2h
+
+# Meeting #12 (19-11-2025)
+### Attendees:
+William Charron-Boyle, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah, Ali Zedan
+
+### Meeting Agenda
+- Discuss Team Progress for all feature sub teams 
+- Discuss iteration 5
+
+### Meeting Discussion/Notes
+Discussing progress per feature group
+- Aliz and William: Profile - In Progress: Focusing on end of semester
+- Marc & jainam: Ai try on - Access tokens issues with minio, URLs working perfectly, In Progress: finalizing Landing page, in progress: Closet frontend
+- Azmi & Joseph: Create Listing, Models updating handed to backend, In progress: create listing, Blocked by models refactoring
+- Nek, Jainam, William: ERD, Done: ERD, Add Task to refactor models based on ERD, In Progress: Implement bit vector for material in database 
+- Joseph & Evan: Filtering & Searching, Blocked by models refactoring, Update tasks to blocked once refactor models task is created 
+- Bulat & Alimurat: Wishlist, Done: Backend, In progress: frontend
+- Alimurat: CI/CD - TBD
+- Ryad: playwright testing scripts - In progress: Adding the responsively tests 
+- Nek: Auth, Done: Refactor auth, Done: Access token react storage, In progress: Email service, In progress: Secure cookies, Need to use reverse proxy, In progress: Deployment 2
+- Amir: US25.5 - TBD
+- Joseph: Browse - Blocked: by models refactor; Update cards to fetch & display location 
+
+### Length
+1h
+
+# Meeting #13 (26-11-2025)
+### Attendees:
+N/A
+
+### Meeting Agenda
+- Cancelled due to finals
+
+### Meeting Discussion/Notes
+- Cancelled due to finals
+
+# Meeting #14 (3-12-2025)
+### Attendees:
+N/A
+
+### Meeting Agenda
+- Cancelled due to finals
+
+### Meeting Discussion/Notes
+- Cancelled due to finals
+
+# Meeting #15 (12-12-2025)
+### Attendees:
+N/A
+
+### Meeting Agenda
+- Cancelled due to finals
+
+### Meeting Discussion/Notes
+- Cancelled due to finals
+
+# Meeting #16 (12-01-2026)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- SSR VS CSR ( server side rendering vs client side ) for release 2?
+
+### Meeting Discussion/Notes
+- Display images from backend in browsing “tie it together” → Nek
+- Pagination, search, filtering → Evan, Joseph,
+- View individual listing (focus) → Marc
+- Seed backend with listings (~100) → Azmi
+- Create listing → Bulat
+- Chatting system → Nek, William, Jainam, Marc  { Signal R -> Release 2 only simple text messaging } { William adjust tables } 
+- Validations logic with cicd → Alimurat 
+- End2End testing (playwright) → Ryad
+
+# Meeting #17 (19-01-2026)
+### Attendees:
+Alimurat Dinchdonmez, Bulat Abdullin, William Charron-Boyle, Ryad Alla, Evan Teboul, Marc-Yves Malchev, Joseph Aladas, Nektarios Zampetoulakis, Azmi Abidi, Jainam Shah
+
+### Meeting Agenda
+- Standup
+
+### Meeting Discussion/Notes
+- Create test containers to test database operations
+- Use test containers over in-memory database
+- Create independent components for search bar, and other browse elements. Restructure frontend, let's remove the organization in terms of buyer and seller and make it uniform
+- Profile page is broken, fix it fix it fix it fix it fix it fix it fix it fix it 
+- AI key will expire, someone needs to make a Google account,
+- Add carousel for items,
+- MAKE THE REPO PRIVATE
+- Description and title/name should not be null for listings, create and deleting listing, users must have verified email to create listing, add sold flag -> Evan
+- Finalize CRUD operations for chatting, backend -> William
+- Chatting frontend -> Marc
+
+
+
