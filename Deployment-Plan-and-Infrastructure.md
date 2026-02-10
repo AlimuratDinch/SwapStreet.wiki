@@ -40,9 +40,9 @@ Feedback collected and action items for improvement
 
 ### R1: Internal/friends and family
 
-### R2: Private server hosted with cloudflare ( alpha-beta ) following the diagram below:
+### R2: Private server hosted with cloudflare (staging) following the diagram below:
 
-<img width="1241" height="709" alt="image" src="https://github.com/user-attachments/assets/2c9fbe31-fc92-46c1-96e9-2b62e6f667d4" />
+<img width="1158" height="661" alt="image" src="https://github.com/user-attachments/assets/feace658-1ed6-470f-af9e-aad4ab4571d1" />
 
 Will require performance testing using K6 to determine how much it can handle. Can always be used as a test production environment even during Release 3 if we do move over to a cloud based service.
 
