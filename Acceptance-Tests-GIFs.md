@@ -1,0 +1,1 @@
+We made GIFs for the Acceptance Tests to show the functionality of the application.
