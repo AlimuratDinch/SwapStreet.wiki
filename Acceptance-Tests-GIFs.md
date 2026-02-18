@@ -6,11 +6,11 @@ We made GIFs for the Acceptance Tests to show the functionality of the applicati
 
 ## US-25: Authentication - Sign Up
 **Acceptance Test**: [US-25](https://github.com/AlimuratDinch/SwapStreet/issues/42)
-![signin](https://github.com/user-attachments/assets/847b156d-6066-4f3d-9752-aac45a842683)
+![signup](https://github.com/user-attachments/assets/445f4662-f52d-4863-b7db-ef0c3c36cd64)
 
 ## US-25: Authentication - Sign In
 **Acceptance Test**: [US-25](https://github.com/AlimuratDinch/SwapStreet/issues/42)
-![signup](https://github.com/user-attachments/assets/445f4662-f52d-4863-b7db-ef0c3c36cd64)
+![signin](https://github.com/user-attachments/assets/847b156d-6066-4f3d-9752-aac45a842683)
 
 ## US-26: Landing Page
 **Acceptance Test**: [US-26](https://github.com/AlimuratDinch/SwapStreet/issues?q=state%3Aopen%20label%3A%22US-26%3A%20Landing%20Page%22)
