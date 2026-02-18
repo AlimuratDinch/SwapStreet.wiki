@@ -1,8 +1,8 @@
 We made GIFs for the Acceptance Tests to show the functionality of the application.
 
-- [US-25: Authentication - Sign Up](#us-25-interactive-campus-map)
-- [US-25: Authentication - Sign In](#us-25-interactive-campus-map)
-- [US-26: Landing Page](#us-26-interactive-campus-map)
+- [US-25: Authentication - Sign Up](#us-25-authentication-sign-up)
+- [US-25: Authentication - Sign In](#us-25-authentication-sign-in)
+- [US-26: Landing Page](#us-26-landing-page)
 
 ## US-25: Authentication - Sign Up
 **Acceptance Test**: [US-25](https://github.com/AlimuratDinch/SwapStreet/issues/42)
