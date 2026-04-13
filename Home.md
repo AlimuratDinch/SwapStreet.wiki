@@ -6,31 +6,23 @@ All the meetings minutes are logged [here](https://github.com/AlimuratDinch/Cool
 ## 2. Risks
 - **Not enough listings**
   - _Mitigation_: Partner with local thrift stores or small companies to grow the initial inventory. Could also offer incentives (reduced fees, offer sales) to early users
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
 - **Accuracy of AI powered virtual try on**
   - _Mitigation_: Start with a simplified version (measurement-based) before moving to full body images. Could also start with 2D before generating 3D interactive pictures. Provide disclaimers and feedback loops to improve accuracy over time.
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+  - [US-8: Virtual TryOn](https://github.com/AlimuratDinch/SwapStreet/issues/90)
 - **Trust and safety in second-hand transactions** (unreliable sellers, misrepresented items)
   - _Mitigation_: Implement a seller reputation system, buyer protection policies, in-app chat between buyer and seller for additional questions and optional item verification processes (photo checks, verified badges, AI checks, etc.).
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+  - [US-23: Authenticity Badge for Sellers](https://github.com/AlimuratDinch/SwapStreet/issues/22)
 - **Sustainability promises questioned** (users may doubt the real impact)
   - _Mitigation_: Provide clear metrics (ex: CO2 saved per purchase) with verified data sources to support sustainability tracking.
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
+  - [US-11: Sustainability Tracker](https://github.com/AlimuratDinch/SwapStreet/issues/11)
 - **Scalability of operations and shipping** (handling deliveries can be complex and costly)
   - _Mitigation_: Start with buyer-seller coordinated meet-ups, followed by buyer-seller shipping, and then later explore integration with trusted third-party providers.
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
-- **Challenges with bidding/auction model** (ex: conflicts, bidding wars, non-serious bids)
-  - _Mitigation_: Require secure payment holds for bids, allow sellers to set minimum prices and include clear buyer protection/refund policies
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
 - **Revenue model adoption** (users may resist fees or subscriptions)
   - _Mitigation_: Try all the different options we mentioned in the description above, as well as asking the users themselves what they prefer. Introduce premium options carefully once user base grows.
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
 - **Limitations in AI driven outfit builder** (might suggest irrelevant combinations)
   - _Mitigation_: Start simple (rules & filters), improve with user feedback.
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
 - **Inaccuracy in personalized recommendations** (may feel mismatched or intrusive)
   - _Mitigation_: Keep recommendations simple, let users adjust or opt out.
-  - _LINK TO CODE OR STORIES TO PROVIDE EVIDENCE_
 
 ## 3. User Consent and End-user License Agreement
 
